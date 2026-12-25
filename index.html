@@ -5,7 +5,7 @@
 <meta name="viewport" content="width=device-width, initial-scale=1">
 <title>Bean &amp; Bolt | Order intake</title>
 <style>
-:root{color-scheme:light;--ink:#272d26;--muted:#626b60;--line:#e1e5dc;--paper:#fff;--bg:#f5f6f1;--green:#305b42;--green-dark:#20452f;--soft:#e8f0e8;--amber:#b87934;font-family:Arial,Helvetica,sans-serif}*{box-sizing:border-box}body{margin:0;color:var(--ink);background:var(--bg);line-height:1.5}header{background:var(--green-dark);color:#fff}header .wrap{display:flex;align-items:center;gap:12px;padding:22px 0}.brandmark{height:38px;width:38px;border:1px solid #a2b9a5;border-radius:50%;display:grid;place-items:center;font-family:Georgia,serif;font-size:20px}.brand{font:700 22px Georgia,serif;letter-spacing:.3px}.header-subtitle{font-size:12px;color:#cfdfd1}.wrap{width:min(1120px,calc(100% - 44px));margin:0 auto}.intro{margin:32px 0 24px}h1{font-size:clamp(26px,4vw,38px);line-height:1.15;letter-spacing:-1.3px;margin:0 0 6px}p{margin:0;color:var(--muted)}h2{font-size:20px;letter-spacing:-.4px;margin:0}.layout{display:grid;grid-template-columns:minmax(0,1.1fr) minmax(0,1fr);gap:20px;align-items:start}.card{background:var(--paper);border:1px solid var(--line);border-radius:14px;box-shadow:0 3px 12px #20352106;overflow:hidden}.card-header{padding:22px 24px 16px}.card-header p{font-size:13px;margin-top:4px}.table-wrap{overflow-x:auto}table{border-collapse:collapse;width:100%;font-size:13px;text-align:left}th{color:var(--muted);background:#f7f8f4;font-size:11px;letter-spacing:.5px;text-transform:uppercase;white-space:nowrap}td,th{padding:13px 12px;border-bottom:1px solid var(--line);vertical-align:middle}td:first-child,th:first-child{padding-left:24px}td:last-child,th:last-child{padding-right:24px;text-align:right;white-space:nowrap}tr:last-child td{border-bottom:0}td:first-child{font:11px ui-monospace,SFMono-Regular,Consolas,monospace;color:var(--green-dark)}td:nth-child(2){font-weight:600}td:nth-child(3){color:var(--muted)}.price{font-weight:700}.form-body{padding:0 24px 24px}label{display:block;font-weight:700;font-size:13px;margin:13px 0 6px}input,textarea{font:inherit;color:var(--ink);border:1px solid #cbd2c5;border-radius:8px;width:100%;padding:12px;background:#fff}textarea{min-height:156px;resize:vertical}input:focus,textarea:focus,button:focus-visible{outline:3px solid #91b59c;outline-offset:2px}button{font:inherit;cursor:pointer}button.submit{margin-top:15px;background:var(--green);color:white;border:0;border-radius:8px;font-weight:700;padding:12px 20px;width:100%}button.submit:hover{background:var(--green-dark)}#result{margin-top:14px;padding:14px;border-radius:8px;background:var(--soft);font-size:14px;color:var(--green-dark)}#result[hidden]{display:none}.samples-card{margin-top:20px}.sample-list{padding:0 24px 22px;display:grid;gap:10px}.sample{width:100%;background:#fff;text-align:left;border:1px solid var(--line);border-radius:9px;padding:12px 14px;color:var(--ink)}.sample:hover,.sample[aria-pressed=true]{border-color:var(--green);background:var(--soft)}.sample-top{display:flex;align-items:center;justify-content:space-between;gap:8px;font-size:12px;margin-bottom:4px}.sample-top strong{color:var(--green-dark)}.sample-channel{color:var(--muted);font-size:11px;text-transform:capitalize}.sample-message{font-size:13px;line-height:1.45;display:block}.load-status{font-size:13px;color:var(--muted);padding:18px 24px}.error{color:#9d301d}footer{padding:24px 0 32px;color:var(--muted);font-size:12px}.sample-hint{font-size:12px}.sr-only{position:absolute;width:1px;height:1px;overflow:hidden;clip:rect(0,0,0,0)}@media(max-width:850px){.layout{grid-template-columns:1fr}.wrap{width:calc(100% - 28px)}.intro{margin:24px 0 18px}.card-header{padding:18px 18px 14px}.form-body,.sample-list{padding-left:18px;padding-right:18px}td:first-child,th:first-child{padding-left:16px}td:last-child,th:last-child{padding-right:16px}}@media(max-width:420px){table{min-width:520px}.brand{font-size:20px}}@media(prefers-reduced-motion:no-preference){button{transition:background .15s,border-color .15s}}
+:root{color-scheme:light;--ink:#272d26;--muted:#626b60;--line:#e1e5dc;--paper:#fff;--bg:#f5f6f1;--green:#305b42;--green-dark:#20452f;--soft:#e8f0e8;font-family:Arial,Helvetica,sans-serif}*{box-sizing:border-box}body{margin:0;color:var(--ink);background:var(--bg);line-height:1.5}header{background:var(--green-dark);color:#fff}header .wrap{display:flex;align-items:center;gap:12px;padding:22px 0}.brandmark{height:38px;width:38px;border:1px solid #a2b9a5;border-radius:50%;display:grid;place-items:center;font-family:Georgia,serif;font-size:20px}.brand{font:700 22px Georgia,serif;letter-spacing:.3px}.header-subtitle{font-size:12px;color:#cfdfd1}.wrap{width:min(1120px,calc(100% - 44px));margin:0 auto}.intro{margin:32px 0 24px}h1{font-size:clamp(26px,4vw,38px);line-height:1.15;letter-spacing:-1.3px;margin:0 0 6px}p{margin:0;color:var(--muted)}h2{font-size:20px;letter-spacing:-.4px;margin:0}.layout{display:grid;grid-template-columns:minmax(0,1.1fr) minmax(0,1fr);gap:20px;align-items:start}.card{background:var(--paper);border:1px solid var(--line);border-radius:14px;box-shadow:0 3px 12px #20352106;overflow:hidden}.card-header{padding:22px 24px 16px}.card-header p{font-size:13px;margin-top:4px}.table-wrap{overflow-x:auto}table{border-collapse:collapse;width:100%;font-size:13px;text-align:left}th{color:var(--muted);background:#f7f8f4;font-size:11px;letter-spacing:.5px;text-transform:uppercase;white-space:nowrap}td,th{padding:13px 12px;border-bottom:1px solid var(--line);vertical-align:middle}td:first-child,th:first-child{padding-left:24px}td:last-child,th:last-child{padding-right:24px;text-align:right;white-space:nowrap}tr:last-child td{border-bottom:0}td:first-child{font:11px ui-monospace,SFMono-Regular,Consolas,monospace;color:var(--green-dark)}td:nth-child(2){font-weight:600}td:nth-child(3){color:var(--muted)}.price{font-weight:700}.form-body{padding:0 24px 24px}label{display:block;font-weight:700;font-size:13px;margin:13px 0 6px}input,textarea{font:inherit;color:var(--ink);border:1px solid #cbd2c5;border-radius:8px;width:100%;padding:12px;background:#fff}textarea{min-height:156px;resize:vertical}input:focus,textarea:focus,button:focus-visible{outline:3px solid #91b59c;outline-offset:2px}button{font:inherit;cursor:pointer}button.submit{margin-top:15px;background:var(--green);color:white;border:0;border-radius:8px;font-weight:700;padding:12px 20px;width:100%}button.submit:hover{background:var(--green-dark)}#result{margin-top:14px;padding:14px;border-radius:8px;background:var(--soft);font-size:14px;color:var(--green-dark)}#result[hidden]{display:none}.samples-card{margin-top:20px}.sample-list{padding:0 24px 22px;display:grid;gap:10px}.sample{width:100%;background:#fff;text-align:left;border:1px solid var(--line);border-radius:9px;padding:12px 14px;color:var(--ink)}.sample:hover,.sample[aria-pressed=true]{border-color:var(--green);background:var(--soft)}.sample-top{display:flex;align-items:center;justify-content:space-between;gap:8px;font-size:12px;margin-bottom:4px}.sample-top strong{color:var(--green-dark)}.sample-channel{color:var(--muted);font-size:11px;text-transform:capitalize}.sample-message{font-size:13px;line-height:1.45;display:block}.load-status{font-size:13px;color:var(--muted);padding:18px 24px}.error{color:#9d301d}footer{padding:24px 0 32px;color:var(--muted);font-size:12px}@media(min-width:851px){.order-column{grid-column:2;grid-row:1}.catalog-card{grid-column:1;grid-row:1}}@media(max-width:850px){.layout{grid-template-columns:1fr}.wrap{width:calc(100% - 28px)}.intro{margin:24px 0 18px}.card-header{padding:18px 18px 14px}.form-body,.sample-list{padding-left:18px;padding-right:18px}td:first-child,th:first-child{padding-left:16px}td:last-child,th:last-child{padding-right:16px}}@media(max-width:600px){table,tbody{display:block}thead{position:absolute;width:1px;height:1px;overflow:hidden;clip-path:inset(50%)}tbody tr{display:grid;grid-template-columns:auto 1fr auto;grid-template-areas:"name name price" "roast size sku";column-gap:12px;padding:11px 18px;border-bottom:1px solid var(--line)}tbody tr:last-child{border-bottom:0}tbody tr td{display:block;border:0;padding:0}td:nth-child(1){grid-area:sku;justify-self:end;align-self:center}td:nth-child(2){grid-area:name}td:nth-child(3){grid-area:roast}td:nth-child(4){grid-area:size}td:nth-child(5){grid-area:price;text-align:right}}@media(max-width:420px){.brand{font-size:20px}}@media(prefers-reduced-motion:no-preference){button{transition:background .15s,border-color .15s}}
 </style>
 </head>
 <body>
@@ -13,30 +13,142 @@
 <main class="wrap">
   <section class="intro"><h1>Order intake</h1><p>Enter an incoming customer message or select a sample order below.</p></section>
   <div class="layout">
-    <section class="card" aria-labelledby="catalog-heading"><div class="card-header"><h2 id="catalog-heading">Coffee catalog</h2><p id="catalog-summary">Prices in ILS per bag</p></div>
-      <p id="catalog-status" class="load-status" role="status">Loading catalog…</p>
-      <div class="table-wrap" tabindex="0" aria-label="Scrollable coffee catalog"><table id="catalog-table" hidden><thead><tr><th scope="col">SKU</th><th scope="col">Name</th><th scope="col">Roast</th><th scope="col">Bag size</th><th scope="col">Price</th></tr></thead><tbody></tbody></table></div>
-    </section>
-    <div>
+    <div class="order-column">
       <section class="card" aria-labelledby="form-heading"><div class="card-header"><h2 id="form-heading">New order</h2><p>Paste the customer's original message.</p></div><form id="order-form" class="form-body"><label for="customer">Customer name</label><input id="customer" name="customer" placeholder="e.g. Café Lior" required autocomplete="off"><label for="message">Order message</label><textarea id="message" name="message" placeholder="Paste the WhatsApp or email message here…" required></textarea><button type="submit" class="submit">Submit order</button><div id="result" role="status" hidden></div></form></section>
       <section class="card samples-card" aria-labelledby="samples-heading"><div class="card-header"><h2 id="samples-heading">Sample orders</h2><p>Choose a message to fill the form.</p></div><p id="samples-status" class="load-status" role="status">Loading samples…</p><div class="sample-list" id="sample-list"></div></section>
     </div>
+    <section class="card catalog-card" aria-labelledby="catalog-heading"><div class="card-header"><h2 id="catalog-heading">Coffee catalog</h2><p id="catalog-summary">Prices in ILS per bag</p></div>
+      <p id="catalog-status" class="load-status" role="status">Loading catalog…</p>
+      <div class="table-wrap" tabindex="0" aria-label="Scrollable coffee catalog"><table id="catalog-table" role="table" hidden><thead role="rowgroup"><tr role="row"><th scope="col" role="columnheader">SKU</th><th scope="col" role="columnheader">Name</th><th scope="col" role="columnheader">Roast</th><th scope="col" role="columnheader">Bag size</th><th scope="col" role="columnheader">Price</th></tr></thead><tbody role="rowgroup"></tbody></table></div>
+    </section>
   </div>
   <footer>Bean &amp; Bolt order intake · Session 1 prototype</footer>
 </main>
 <script>
 'use strict';
+const form = document.querySelector('#order-form');
 const customer = document.querySelector('#customer');
 const message = document.querySelector('#message');
 const result = document.querySelector('#result');
 const list = document.querySelector('#sample-list');
-const currency = new Intl.NumberFormat('en-IL', {style:'currency',currency:'ILS',maximumFractionDigits:0});
-async function loadJSON(path) { const response = await fetch(path); if (!response.ok) throw new Error(`HTTP ${response.status}`); const data = await response.json(); if (!Array.isArray(data)) throw new Error('Expected an array'); return data; }
-function showError(id, name) {const element=document.querySelector(id);element.textContent=`Unable to load ${name}. Check that the JSON file is available and reload.`;element.classList.add('error');}
-async function loadCatalog(){try{const catalog=await loadJSON('./catalog.json');const tbody=document.querySelector('#catalog-table tbody');for(const product of catalog){ const row=document.createElement('tr'); for(const [index,value] of [product.sku,product.name,product.roast,product.bag,currency.format(product.price)].entries()){const cell=document.createElement('td');cell.textContent=value;if(index===4)cell.className='price';row.append(cell);} tbody.append(row);}document.querySelector('#catalog-summary').textContent=`${catalog.length} products · ILS per bag`;document.querySelector('#catalog-status').hidden=true;document.querySelector('#catalog-table').hidden=false;}catch(error){showError('#catalog-status','the coffee catalog');console.error(error);}}
-async function loadSamples(){try{const samples=await loadJSON('./sample-orders.json');for(const sample of samples){const button=document.createElement('button');button.type='button';button.className='sample';button.setAttribute('aria-pressed','false');const top=document.createElement('span');top.className='sample-top';const title=document.createElement('strong');title.textContent=`${sample.id} · ${sample.customer}`;const channel=document.createElement('span');channel.className='sample-channel';channel.textContent=sample.channel;top.append(title,channel);const body=document.createElement('span');body.className='sample-message';body.textContent=sample.message;button.append(top,body);button.addEventListener('click',()=>{customer.value=sample.customer;message.value=sample.message;result.hidden=true;list.querySelectorAll('button').forEach(item=>item.setAttribute('aria-pressed',String(item===button)));message.focus();});list.append(button);}document.querySelector('#samples-status').hidden=true;}catch(error){showError('#samples-status','sample orders');console.error(error);}}
-document.querySelector('#order-form').addEventListener('submit',event=>{event.preventDefault();result.textContent='Order processing is connected in Session 2.';result.hidden=false;});
-loadCatalog();loadSamples();
+const currency = new Intl.NumberFormat('en-IL', { style: 'currency', currency: 'ILS', maximumFractionDigits: 0 });
+let loadedSample = null;
+
+async function loadJSON(path) {
+  const response = await fetch(path);
+  if (!response.ok) throw new Error(`HTTP ${response.status}`);
+  const data = await response.json();
+  if (!Array.isArray(data)) throw new Error('Expected an array');
+  return data;
+}
+
+function showError(id, name) {
+  const element = document.querySelector(id);
+  element.textContent = `Unable to load ${name}. Check that the JSON file is available and reload.`;
+  element.classList.add('error');
+}
+
+async function loadCatalog() {
+  try {
+    const catalog = await loadJSON('./catalog.json');
+    const tbody = document.querySelector('#catalog-table tbody');
+    for (const product of catalog) {
+      const row = document.createElement('tr');
+      row.setAttribute('role', 'row');
+      const values = [product.sku, product.name, product.roast, product.bag, currency.format(product.price)];
+      for (const [index, value] of values.entries()) {
+        const cell = document.createElement('td');
+        cell.setAttribute('role', 'cell');
+        cell.textContent = value;
+        if (index === 4) cell.className = 'price';
+        row.append(cell);
+      }
+      tbody.append(row);
+    }
+    document.querySelector('#catalog-summary').textContent = `${catalog.length} products · ILS per bag`;
+    document.querySelector('#catalog-status').hidden = true;
+    document.querySelector('#catalog-table').hidden = false;
+  } catch (error) {
+    showError('#catalog-status', 'the coffee catalog');
+    console.error(error);
+  }
+}
+
+function matchesLoadedSample() {
+  return loadedSample !== null
+    && customer.value === loadedSample.customer
+    && message.value === loadedSample.message;
+}
+
+function markSelected(selected) {
+  for (const button of list.querySelectorAll('button')) {
+    button.setAttribute('aria-pressed', String(button === selected));
+  }
+}
+
+function selectSample(sample, button) {
+  const hasText = customer.value.trim() || message.value.trim();
+  if (hasText && !matchesLoadedSample() && !window.confirm('Replace the text in the form with this sample?')) return;
+  loadedSample = sample;
+  customer.value = sample.customer;
+  message.value = sample.message;
+  customer.setCustomValidity('');
+  message.setCustomValidity('');
+  result.hidden = true;
+  markSelected(button);
+  message.focus();
+}
+
+function createSpan(className, text) {
+  const span = document.createElement('span');
+  span.className = className;
+  span.textContent = text;
+  return span;
+}
+
+async function loadSamples() {
+  try {
+    const samples = await loadJSON('./sample-orders.json');
+    for (const sample of samples) {
+      const button = document.createElement('button');
+      button.type = 'button';
+      button.className = 'sample';
+      button.setAttribute('aria-pressed', 'false');
+      const top = createSpan('sample-top', '');
+      const title = document.createElement('strong');
+      title.textContent = `${sample.id} · ${sample.customer}`;
+      top.append(title, createSpan('sample-channel', sample.channel));
+      button.append(top, createSpan('sample-message', sample.message));
+      button.addEventListener('click', () => selectSample(sample, button));
+      list.append(button);
+    }
+    document.querySelector('#samples-status').hidden = true;
+  } catch (error) {
+    showError('#samples-status', 'sample orders');
+    console.error(error);
+  }
+}
+
+form.addEventListener('input', event => {
+  event.target.setCustomValidity('');
+  result.hidden = true;
+  if (!matchesLoadedSample()) markSelected(null);
+});
+
+form.addEventListener('submit', event => {
+  event.preventDefault();
+  customer.setCustomValidity(customer.value.trim() ? '' : 'Enter the customer name.');
+  message.setCustomValidity(message.value.trim() ? '' : 'Enter the order message.');
+  if (!form.reportValidity()) {
+    result.hidden = true;
+    return;
+  }
+  result.textContent = 'Order processing is connected in Session 2.';
+  result.hidden = false;
+});
+
+loadCatalog();
+loadSamples();
 </script>
 </body>
 </html>
