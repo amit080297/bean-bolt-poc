@@ -28,6 +28,7 @@ Rules:
 - For any unresolved issue, set needs_clarification to true, place actionable customer-facing questions in questions, and never mark the order approved.
 - A weight in kg means that many 1 kg bags.
 - "Colombia" without "decaf" means COL-HUI-1K.
+- Exception: if the customer names a Friday or Saturday, put that date in delivery_date and do not ask about the day. The next step checks it, empties the date and asks.
 
 Customer: {{ $json.body.customer }}
 Received at: {{ $json.body.received_at }}
