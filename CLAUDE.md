@@ -7,7 +7,7 @@ Bean & Bolt Roasters sells wholesale coffee to about 40 cafés, bakeries and off
 - `catalog.json`: 8 valid products; `sku`, `name`, `roast`, `bag`, `price` (ILS per bag).
 - `sample-orders.json`: six fictional messages including customer, channel, received_at and message. Received on Sunday 2026-12-06.
 - `case-brief.md`: authoritative business requirements.
-- `expected-outputs.md`: three hand-written test cases.
+- `expected-outputs.md`: test cases for all six samples (S1, S3 and S5 hand-written; S2, S4 and S6 added later).
 - Return JSON: `{"customer":"","delivery_date":"YYYY-MM-DD","items":[{"sku":"","quantity":0}],"needs_clarification":false,"questions":[],"notes":""}`. Use an empty date if a requested date is invalid and awaiting clarification; keep only unambiguous items. Record assumptions in notes.
 
 ## Business rules

@@ -61,3 +61,61 @@ Input: "Can we get 4 bags of the Kenyan you had last month + 3 espresso"
 ```
 
 Why: Kenyan coffee is absent from the catalog; House Espresso has two bag sizes, so neither line can be assigned a valid SKU without asking.
+
+## Standing order with a change: S2, Office Hub
+
+Input: "Same as usual but double the Ethiopian this week."
+
+```json
+{
+  "customer": "Office Hub",
+  "delivery_date": "2026-12-07",
+  "items": [
+    { "sku": "ETH-YIR-1K", "quantity": 8 },
+    { "sku": "HOUSE-ESP-1K", "quantity": 2 }
+  ],
+  "needs_clarification": false,
+  "questions": [],
+  "notes": "Standing order with Ethiopia Yirgacheffe doubled from 4 to 8. No delivery day given; Monday is the earliest valid day."
+}
+```
+
+Why: the standing order names both SKUs, "double" applies to the Ethiopian only, and the message arrived before 14:00.
+
+## Change to an existing order: S4, Café Lior
+
+Input: "add 1 decaf to tuesday's order pls"
+
+```json
+{
+  "customer": "Café Lior",
+  "delivery_date": "2026-12-08",
+  "items": [
+    { "sku": "DECAF-COL-1K", "quantity": 1 }
+  ],
+  "needs_clarification": true,
+  "questions": ["Can you confirm what is in your Tuesday order, so we can add 1 bag (1 kg) of Decaf Colombia to it?"],
+  "notes": "This is an addition only. Dana must check the existing Tuesday order; do not assume its contents or total."
+}
+```
+
+Why: decaf comes in one size, but the existing order is not available, so the change and the 3-bag minimum cannot be verified.
+
+## Standing order after 14:00: S6, Green Desk
+
+Input: "the usual, as early as you can"
+
+```json
+{
+  "customer": "Green Desk",
+  "delivery_date": "2026-12-08",
+  "items": [
+    { "sku": "COL-HUI-1K", "quantity": 3 }
+  ],
+  "needs_clarification": false,
+  "questions": [],
+  "notes": "Standing order. Received after 14:00 on Sunday, so Tuesday is the earliest delivery day."
+}
+```
+
+Why: the standing order meets the 3-bag minimum, and a 16:30 arrival skips Monday.
