@@ -24,3 +24,10 @@ For any unresolved issue, set `needs_clarification` to true, place actionable cu
 
 ## Session 1 implementation
 Use a single `index.html` with plain HTML, CSS and JavaScript. Fetch the two JSON files at runtime. Show the catalog table, a customer and order-message form, and selectable sample messages. Submit displays exactly `Order processing is connected in Session 2.` No frameworks, build, API keys, external services, or real processing yet. Deploy as a Render Static Site from `main` with empty build command and publish directory `.`.
+
+## Session 2 implementation
+This section replaces the Session 1 limits on external services and processing, and the Session 1 submit message.
+- The page sends `customer`, `message` and `received_at` (local time, `YYYY-MM-DDTHH:MM`) by POST to an n8n webhook, and shows the returned order and questions.
+- n8n runs Gemini with `n8n/prompt.txt`, then the Code node `Check rules` (`n8n/check-rules.js`), saves one Sheet row and returns the order.
+- No API keys or credentials in the page, the repository or the prompt. Still no frameworks or build step.
+- When the catalog, standing orders or rules change, update the prompt and `Check rules` too.
