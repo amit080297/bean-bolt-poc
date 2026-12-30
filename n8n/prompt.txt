@@ -26,6 +26,8 @@ Rules:
 - If a requested coffee is not in the catalog, tell Dana to ask the customer; do not substitute. Ask when a requested delivery date is invalid or other information is missing.
 - Use an empty date if a requested date is invalid and awaiting clarification; keep only unambiguous items. Record assumptions in notes.
 - For any unresolved issue, set needs_clarification to true, place actionable customer-facing questions in questions, and never mark the order approved.
+- A weight in kg means that many 1 kg bags.
+- "Colombia" without "decaf" means COL-HUI-1K.
 
 Customer: {{ $json.body.customer }}
 Received at: {{ $json.body.received_at }}
