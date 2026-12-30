@@ -28,7 +28,7 @@
 <script>
 'use strict';
 // Production webhook URL from n8n. While empty, Submit shows the placeholder message.
-const WEBHOOK_URL = '';
+const WEBHOOK_URL = 'https://amit-bean-bolt.app.n8n.cloud/webhook/order-amit';
 const form = document.querySelector('#order-form');
 const customer = document.querySelector('#customer');
 const message = document.querySelector('#message');
@@ -213,8 +213,7 @@ function showFailure(reason) {
 async function sendOrder() {
   const request = ++latestRequest;
   const submit = form.querySelector('.submit');
-  // An unchanged sample keeps its own received time, so results match expected-outputs.md.
-  const receivedAt = matchesLoadedSample() ? loadedSample.received_at : localNow();
+  const receivedAt = localNow();
   submit.disabled = true;
   result.textContent = 'Processing order...';
   result.hidden = false;
